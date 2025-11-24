@@ -1,2 +1,5 @@
 # Dittodex_2025
-Trabalho de pw 2025 realizado por filipe heliodoro e andré delares
+DittoDex, sua Pokedex em forma de website.
+
+## Descrição do Projeto:
+Esta é uma versão mais recente, com funções diferentes.
